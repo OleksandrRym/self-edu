@@ -22,10 +22,22 @@ clustering - find pattern for big amount of data and split it into little cluste
     -  Agent -> move -> Enviroment ; Enviroment -> reward signal+state -> Agent
 
 
+loss - error in 1 object
+cost - error in all dataset
 
 # System ML
 
 ![System](ML with Scikit-Learn Keras&Tensorflow/img/ml_pipeline.png)
+
+
+
+
+
+
+
+
+
+
 
 cross-validation -
 generalization error) - 
