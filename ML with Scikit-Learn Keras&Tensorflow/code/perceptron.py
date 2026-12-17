@@ -20,6 +20,8 @@ class Perceptron:
                 self.b_ += update
                 errors += int(update != 0.0)
             self.errors_.append(errors)
+        print(self.w_)
+        print(self.b_)
         return self
 
     def net_input(self,X):
