@@ -6,3 +6,9 @@
 
 ### (o(z))
 - (o(z)) = z.
+
+### MSE (Mean Squared Error)
+- 
+
+### Gradient Descent
+- method find minimum in func
