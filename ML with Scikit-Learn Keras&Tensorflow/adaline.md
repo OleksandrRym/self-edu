@@ -8,7 +8,14 @@
 - (o(z)) = z.
 
 ### MSE (Mean Squared Error)
-- 
+- Середня Квадратична Помилка
+- MSE = (1/n) * Σ (yᵢ − ŷᵢ)²
+
+### Threshold function
+
+### Gradient 
+- vector which show directions of the faster growth
+
 
 ### Gradient Descent
 - method find minimum in func
