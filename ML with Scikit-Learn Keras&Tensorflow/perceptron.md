@@ -1,8 +1,10 @@
 # MATH
 
 # Perceptron
-![](ML with Scikit-Learn Keras&Tensorflow/img/perceptron.png)
+![](img/perceptron/perceptron.png)
 
+
+![](ML with Scikit-Learn Keras&Tensorflow/img/perceptron/perceptron_iris_cheatsheet.png)
 ## x1, x2 (inputs) 
   - данні про 1 приклад
   - 1,2 це номер ознаки дослідження (for example висота та ширина)
