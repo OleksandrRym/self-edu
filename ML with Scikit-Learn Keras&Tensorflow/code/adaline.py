@@ -24,7 +24,7 @@ class AdalineGD:
         return self
 
     def net_input(self, X):
-        return np.dot(X, self.w_) + self.b_
+        return np.dot(X, self.w_) + self.b_ #Σ WiXi + b
 
     def activation(self, X):
         return X
