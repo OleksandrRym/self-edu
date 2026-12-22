@@ -14,8 +14,8 @@ class AdalineGD:
         self.losses_ = []
 
         for _ in range(self.n_iter):
-            net_input = self.net_input(X)
-            output = self.activation(net_input)
+            net_input = self.net_input(X)                               # all matrix
+            output = self.activation(net_input)                         # same to net_input
             errors = y - output
             self.w_ += self.eta * 2.0 * X.T.dot(errors) / X.shape[0]
             self.b_ += self.eta * 2.0 * errors.mean()

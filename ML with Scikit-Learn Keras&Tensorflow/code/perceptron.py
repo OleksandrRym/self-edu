@@ -17,7 +17,7 @@ class Perceptron:
             for xi, target in zip(X, y):                        # xi= features([5.1, 1.4]) ; target 0 or 1
                 update = self.eta * (target - self.predict(xi)) # update = 0.01 * (1-0) = 0.01
                 self.w_ += update * xi                          #w_ = 0.01* ([5,1][1,4])
-                self.b_ += update
+                self.b_ += update                               #b_ = 0.01
                 errors += int(update != 0.0)
             self.errors_.append(errors)
         return self
@@ -26,4 +26,4 @@ class Perceptron:
         return np.dot(X, self.w_) + self.b_ #Σ WiXi + b
 
     def predict(self, X):
-        return np.where(self.net_input(X) >= 0.0, 1, 0)
+        return np.where(self.net_input(X) >= 0.0, 1, 0)   #if net_input > 0 ? 1 : 0
